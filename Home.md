@@ -2,6 +2,6 @@ Welcome to the `tumbledemerald` wiki! Here, you can find a complete walkthrough 
 
 
 
-                                                  **Contents**
+                                                      Contents
 
 - [FAQ's](https://github.com/Rebirth-Devs/tumbledemerald/wiki/FAQ's)
